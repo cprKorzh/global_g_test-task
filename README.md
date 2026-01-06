@@ -156,37 +156,37 @@ GET /api/questions/random
 **Обработка ошибок в вывод:**
 
 - `400 Bad Request` - невалидные параметры (например, count > 50 или count < 1)
-  ```json
-  { "error": "count must be between 1 and 50" }
-  ```
+	```json
+	{ "error": "count must be between 1 and 50" }
+	```
 
 -  `400 Bad Request` - конфликт фильтров
-```json
-{ "error": "sectionId does not belong to examId" }
-```
+	```json
+	{ "error": "sectionId does not belong to examId" }
+	```
 
 - `404 Not Found` - экзамен или секция не найдены
-```json
-{ "error": "Exam not found" }
-```
-
-```json
-{ "error": "Section not found" }
-```
+	```json
+	{ "error": "Exam not found" }
+	```
+	
+	```json
+	{ "error": "Section not found" }
+	```
 
 - `200 OK` - если найдено меньше вопросов, чем запрошено, возвращаем сколько есть
-  ```json
-  {
-    "questions": [...],
-    "requested": 10,
-    "returned": 3
-  }
-  ```
+	```json
+	{
+	"questions": [...],
+	"requested": 10,
+	"returned": 3
+	}
+	```
 
 - `500 Internal Server Error` - ошибка базы данных или сервера
-  ```json
-  { "error": "Internal server error" }
-  ```
+	```json
+	{ "error": "Internal server error" }
+	```
 
 ## Задача 3: Комментарий
 
